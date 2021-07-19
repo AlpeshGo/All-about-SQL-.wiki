@@ -105,3 +105,67 @@ _**Which of the following can be used in a SELECT statement to restrict a result
 
 Correct
 Correct. You can use all of these keywords to restrict a result set.
+
+
+***
+
+## Practice Quiz Week - 3
+_**Question 1**_
+_**Which of the following statements about built-in database functions is correct?**_
+* Built-in database functions must be called from a programming language like Python.
+* **Built-in database functions reduce the amount of data that is retrieved.**
+* Built-in database functions may increase processing time.
+* Built-in database functions may increase network bandwidth consumed.
+Correct
+Correct. Built-in database functions process within the database itself, so the amount of data that is retrieved to the client machine is significantly reduced.
+
+***
+
+_**Question 2**_
+_**Which of the following SQL queries would return the day of the week each dog was rescued?**_
+* SELECT DAY(RescueDate) From PetRescue WHERE Animal = ‘Dog’;
+* SELECT DAYOFWEEK(RescueDate) From PetRescue; 
+* **SELECT DAYOFWEEK(RescueDate) From PetRescue WHERE Animal = ‘Dog’;**
+* SELECT RescueDate From PetRescue WHERE Animal = ‘Dog’;
+
+Correct
+Correct. The DAYOFWEEK() function returns the day of the week, and the WHERE clause correctly specifies the animal as a dog.
+
+***
+
+_**Question 3**_
+_**What is the result of the following query:**_ 
+```
+SELECT (Current_Date – RescueDate) FROM PetRescue
+```
+* Returns the rescue date for each rescue.
+* **Returns how long it has been since each rescue.**
+* Returns today’s date
+* Returns the current date and rescue date columns.
+
+Correct
+Correct. This query returns how long it has been since the rescue.
+
+***
+
+**Question 4**
+**Which of the following queries will return the employees who earn less than the average salary?**
+* SELECT * FROM Employees WHERE Salary < (SELECT AVG(Salary))
+* SELECT AVG(Salary) FROM Employees WHERE Salary < AVG(Salary) 
+* **SELECT * FROM Employees WHERE Salary < (SELECT AVG(Salary) FROM Employees);**
+* SELECT * FROM Employees WHERE Salary < AVG(Salary) 
+
+Correct
+Correct. The AVG(Salary) function must be included in a sub-query within the WHERE clause.
+
+***
+
+_**Question 5**_
+_**What are the three ways to work with multiple tables in the same query?**_
+* Built-in functions, implicit joins, JOIN operators
+* Sub-queries, Implicit joins, normalization
+* **Sub-queries, Implicit joins, JOIN operators**
+* Sub-queries, APPEND, JOIN operators
+
+Correct
+Correct: You can retrieve information from more than one table by using a sub-query, an implicit join, or a JOIN operator like INNER JOIN, LEFT OUTER JOIN, RIGHT OUTER JOIN, or FULL OUTER JOIN.
